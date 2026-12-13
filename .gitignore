@@ -1,0 +1,14 @@
+.DS_Store
+*.class
+*.jar
+*.ctxt
+*.pdf
+.idea/
+.vscode/
+target/
+out/
+metadata.yml
+team.defs
+bluej.pkh
+.env
+*.log
